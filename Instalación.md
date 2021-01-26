@@ -3,4 +3,6 @@
 
 1. xxxx
 2. xxxxx
- Luego bpm install
+
+
+ Luego npm install
